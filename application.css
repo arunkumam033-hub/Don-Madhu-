@@ -1,0 +1,31 @@
+#on1{
+    background-color: black;
+    color: white;
+    border: 20px solid white;
+    padding: 40px;
+}
+#p1{
+    background-color: black;
+    color: gray;
+    padding: 20px;
+}
+#fo1{
+    margin: 30px;
+}
+#tr3{
+    color: red;
+    padding-left: 90px;
+    margin: 15px;
+}
+#p2{
+    padding: 10px;
+}
+#div1{
+    background-color: black;
+    color: white;
+    padding: 20px;
+    margin: 20px;
+}
+td{
+    padding: 5px;
+}
